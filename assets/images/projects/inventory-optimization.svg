@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#3B0764"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#grid)"/>
+  <rect width="600" height="400" fill="url(#glow)"/>
+  <g fill="#C084FC" fill-opacity="0.85">
+    <rect x="400" y="200" width="56" height="56" rx="6"/><rect x="462" y="200" width="56" height="56" rx="6"/>
+    <rect x="431" y="138" width="56" height="56" rx="6"/>
+  </g>
+  <g stroke="#3B0764" stroke-width="3" stroke-opacity="0.6">
+    <line x1="428" y1="200" x2="428" y2="256"/><line x1="490" y1="200" x2="490" y2="256"/><line x1="459" y1="138" x2="459" y2="194"/>
+  </g>
+  <polyline points="70,150 70,280 150,150 150,280 230,150 230,280 310,150 310,280 350,220" fill="none" stroke="#E9D5FF" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="60" y1="250" x2="360" y2="250" stroke="#C084FC" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="70" y="330" fill="#E9D5FF" fill-opacity="0.8" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600">safety stock</text>
+  <rect x="0" y="392" width="600" height="8" fill="#C084FC" fill-opacity="0.9"/>
+</svg>

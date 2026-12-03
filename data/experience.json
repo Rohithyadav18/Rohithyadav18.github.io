@@ -3,39 +3,51 @@
   "sectionTitle": "Professional Experience",
   "experiences": [
     {
-      "title": "Marketing Analyst",
+      "title": "Supply Chain Analyst",
       "company": "PepsiCo",
       "logo": "assets/images/logos/pepsico.svg",
       "period": "Feb 2026 – Present",
       "location": "USA",
       "description": "",
       "responsibilities": [
-        "Built a live GA4 and BigQuery dashboard tracking 500K daily active users, revenue, conversion funnel, and channel attribution with a 5-minute refresh rate; identified that mobile traffic was 62% of volume but only 34% of revenue, directing optimization toward high-intent segments.",
-        "Engineered an automated anomaly detection system flagging traffic drops over 15% or conversion spikes over 25% per channel within 5 minutes, cutting incident response time from 4 hours to 15 minutes.",
-        "Analyzed a 6-month dataset across 12 traffic sources and found email-sourced users had a 4.1x higher repeat purchase rate than paid search users, informing a $320K annual email budget increase.",
-        "Automated daily performance reporting to 8 executives via Looker Studio, replacing 90-minute manual Excel work with a 10-minute refresh and freeing 7 hours per week.",
-        "Revealed iOS users converted at 2.3x the rate of Android users and recommended an iOS-focused paid social budget shift with a projected 18% incremental mobile revenue.",
-        "Built a predictive revenue dashboard flagging pacing shortfalls 3 days in advance, enabling real-time budget rebalancing and $180K in revenue recovery.",
-        "Created KPI-to-campaign drill-down that surfaced 3 underperforming Google Ads campaigns with CPA 28% above target, prompting adjustments that yielded a 16% CPA reduction."
+        "Analyzed inventory levels, replenishment requirements, and demand patterns across 500+ SKUs using Excel, SQL, and ERP data, supporting supply planning and identifying potential shortages and excess inventory.",
+        "Monitored 8+ supply chain KPIs, including inventory turnover, forecast accuracy, fill rate, service level, stockout rate, backorders, and OTD/OTIF, identifying operational exceptions across 15+ suppliers.",
+        "Developed Power BI and Excel dashboards using Power Query, Pivot Tables, VLOOKUP, and XLOOKUP, consolidating and validating 1,000+ records while reducing recurring reporting effort by 10%.",
+        "Evaluated procurement activity, supplier performance, lead times, and replenishment requirements across 3+ planning cycles, performing variance and root cause analysis on 10–15 recurring exceptions per month.",
+        "Collaborated with procurement, warehouse, planning, and business teams to communicate KPI trends, resolve inventory and delivery issues, and support 3+ process-improvement activities."
       ],
-      "technologies": ["SQL", "BigQuery", "GA4", "Looker Studio", "Power BI", "Python"]
+      "technologies": [
+        "Excel",
+        "SQL",
+        "ERP",
+        "Power BI",
+        "Power Query"
+      ]
     },
     {
-      "title": "Marketing Analyst",
+      "title": "Operations Analyst",
       "company": "Mphasis",
       "logo": "assets/images/logos/mphasis.svg",
       "period": "Mar 2021 – Jul 2022",
       "location": "India",
       "description": "",
       "responsibilities": [
-        "Analyzed marketing performance across Google Ads, Meta Ads, LinkedIn Ads, and Email using SQL, Excel, and Power BI, reducing Customer Acquisition Cost by 14% while improving qualified lead generation by 17%.",
-        "Developed RFM customer segmentation models in SQL across 6,500+ customer records, identifying high-value segments that generated 49% of total revenue.",
-        "Conducted funnel analysis across visits, lead forms, MQLs, SQLs, and conversions, identifying a 42% drop-off between MQL and SQL and recommending nurturing workflows projected to lift conversion by 11%.",
-        "Performed cohort retention analysis across 12 monthly cohorts, recommending targeted campaigns that improved repeat customer engagement by 16%.",
-        "Built interactive Power BI dashboards tracking ROAS, CAC, CPL, CTR, Conversion Rate, and CLV, reducing manual reporting by 70% and enabling self-service analytics.",
-        "Automated campaign performance reporting with SQL and Power Query, cutting report generation from 5 hours to under 1 hour while improving accuracy."
+        "Assessed operational data across 300+ records per reporting cycle using Excel, SQL, and ERP reports to support inventory, purchasing, order management, and planning activities.",
+        "Prepared 5+ recurring reports covering inventory levels, order status, supplier activity, lead times, and operational KPIs for business stakeholders.",
+        "Reconciled 500+ operational records using Pivot Tables, VLOOKUP, XLOOKUP, and data validation, identifying discrepancies and improving reporting accuracy.",
+        "Tracked procurement and replenishment activities across multiple material categories, flagging 10+ shortage, delayed-order, and inventory exceptions during recurring reviews.",
+        "Investigated 5–10 recurring exceptions per month through variance and root cause analysis, helping identify process gaps and support corrective actions.",
+        "Evaluated supplier delivery timelines, order fulfillment, lead-time variations, and service-level trends across 10+ supplier/order relationships to support operational follow-up.",
+        "Built Power BI and Tableau reports to visualize operational performance and KPI trends, reducing manual report preparation time by approximately 10%.",
+        "Coordinated with cross-functional stakeholders on reporting requirements, data validation, documentation, and 2–3 process-improvement initiatives."
       ],
-      "technologies": ["SQL", "Power BI", "Excel", "Power Query"]
+      "technologies": [
+        "Excel",
+        "SQL",
+        "ERP",
+        "Power BI",
+        "Tableau"
+      ]
     }
   ]
 }

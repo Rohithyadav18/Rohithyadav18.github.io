@@ -1,67 +1,70 @@
 {
-  "_instructions": "Projects sourced from GitHub (github.com/Rohithyadav18), curated for the Marketing Analyst / Data Analytics domain.",
+  "_instructions": "Projects sourced from GitHub (github.com/Rohithyadav18), curated for supply chain analytics.",
   "sectionTitle": "Featured Projects",
-  "subtitle": "Selected data & analytics work from my GitHub",
+  "subtitle": "Supply chain analytics on real, public data, measured against simple baselines",
   "projects": [
     {
-      "title": "Multi-Source Marketing Analytics",
-      "description": "Unified marketing analytics workspace that consolidates multiple channels into a single attribution and channel-performance view - the kind of cross-source reporting I build day to day.",
-      "category": "Marketing Analytics",
-      "technologies": ["GA4", "BigQuery", "SQL", "HTML"],
-      "icon": "fas fa-bullhorn",
+      "title": "Demand Forecasting",
+      "category": "Demand Planning",
+      "description": "Weekly forecasts for 150 SKUs from 1M real retail order lines, tested on the 13 weeks before Christmas. The model beats an 8-week moving average by 2-3 WAPE points and is chosen on validation with a bias limit, because a forecast that runs 30% low is not usable for replenishment.",
+      "technologies": [
+        "Python",
+        "pandas",
+        "scikit-learn",
+        "WAPE / bias",
+        "ABC analysis"
+      ],
+      "icon": "fas fa-chart-line",
+      "image": "assets/images/projects/demand-forecasting.svg",
+      "github": "https://github.com/Rohithyadav18/demand-forecasting",
+      "demo": "https://github.com/Rohithyadav18/demand-forecasting"
+    },
+    {
+      "title": "Inventory & Safety Stock Optimization",
+      "category": "Inventory Management",
+      "description": "Weekly replenishment simulated on 39 weeks of real demand. Against a 95% target, the textbook safety-stock formula avoided stock-outs in only 90.5% of weeks, while an empirical method reached 95.6%. Compares fill rate, stock value and turns across policies, ABC/XYZ classes and lead times.",
+      "technologies": [
+        "Python",
+        "Simulation",
+        "Safety stock",
+        "Fill rate",
+        "ABC/XYZ"
+      ],
+      "icon": "fas fa-boxes-stacked",
+      "image": "assets/images/projects/inventory-optimization.svg",
+      "github": "https://github.com/Rohithyadav18/inventory-optimization",
+      "demo": "https://github.com/Rohithyadav18/inventory-optimization"
+    },
+    {
+      "title": "Supplier Performance Analytics",
+      "category": "Supplier Performance",
+      "description": "On-time delivery, lead time and freight KPIs in SQL on 10,324 real USAID shipment lines. Distribution-centre shipments ran 83% on time against 95% for shipments direct from vendors, and three suppliers worth $279M were only 86-87% on time. Includes an Excel supplier scorecard.",
+      "technologies": [
+        "SQL",
+        "DuckDB",
+        "Excel",
+        "OTD",
+        "Lead time"
+      ],
+      "icon": "fas fa-truck-fast",
+      "image": "assets/images/projects/supplier-performance.svg",
+      "github": "https://github.com/Rohithyadav18/supplier-performance-analytics",
+      "demo": "https://github.com/Rohithyadav18/supplier-performance-analytics"
+    },
+    {
+      "title": "Multi-Source Data Pipeline",
+      "category": "Data Engineering",
+      "description": "Change-data-capture pipelines (Debezium, Kafka Connect) that bring records from PostgreSQL and MySQL into one unified view, with tests across 3 suites.",
+      "technologies": [
+        "Python",
+        "Debezium",
+        "Kafka Connect",
+        "SQL"
+      ],
+      "icon": "fas fa-database",
       "image": "assets/images/projects/marketing-analytics.svg",
       "github": "https://github.com/Rohithyadav18/multi-source-marketing-analytics",
       "demo": "https://github.com/Rohithyadav18/multi-source-marketing-analytics"
-    },
-    {
-      "title": "Customer Churn Prediction",
-      "description": "Machine-learning model that flags at-risk customers from behavioural and transaction data, enabling targeted retention campaigns before customers leave.",
-      "category": "Predictive Analytics",
-      "technologies": ["Python", "Pandas", "scikit-learn"],
-      "icon": "fas fa-users-slash",
-      "image": "assets/images/projects/churn.svg",
-      "github": "https://github.com/Rohithyadav18/customer-churn-prediction",
-      "demo": "https://github.com/Rohithyadav18/customer-churn-prediction"
-    },
-    {
-      "title": "Online Payments Fraud Detection",
-      "description": "Classification model that detects fraudulent online-payment transactions using feature engineering and imbalanced-data techniques on a large transaction dataset.",
-      "category": "Machine Learning",
-      "technologies": ["Python", "scikit-learn", "Jupyter"],
-      "icon": "fas fa-shield-halved",
-      "image": "assets/images/projects/fraud.svg",
-      "github": "https://github.com/Rohithyadav18/online-payments-fraud-detection-with-machine-learning",
-      "demo": "https://github.com/Rohithyadav18/online-payments-fraud-detection-with-machine-learning"
-    },
-    {
-      "title": "Grocery Retail Prediction & Recommendation",
-      "description": "Demand-prediction and product-recommendation engine for online grocery retail, modelling purchase patterns to lift basket size and repeat purchase.",
-      "category": "Retail Analytics",
-      "technologies": ["Python", "Pandas", "scikit-learn"],
-      "icon": "fas fa-basket-shopping",
-      "image": "assets/images/projects/retail.svg",
-      "github": "https://github.com/Rohithyadav18/online-grocery-retail---prediction-and-recommendation",
-      "demo": "https://github.com/Rohithyadav18/online-grocery-retail---prediction-and-recommendation"
-    },
-    {
-      "title": "Enhanced Anomaly Detection System",
-      "description": "Automated anomaly-detection system that flags traffic and conversion irregularities in real time - the same alerting concept I productionised at PepsiCo.",
-      "category": "Analytics Engineering",
-      "technologies": ["Python", "Time Series", "Statistics"],
-      "icon": "fas fa-wave-square",
-      "image": "assets/images/projects/anomaly.svg",
-      "github": "https://github.com/Rohithyadav18/enhanced-anomaly-detection-system",
-      "demo": "https://github.com/Rohithyadav18/enhanced-anomaly-detection-system"
-    },
-    {
-      "title": "Data Science Salary Estimator",
-      "description": "End-to-end regression project - data collection, cleaning, EDA and modelling - that estimates data-science compensation from role, skills and location.",
-      "category": "Data Science",
-      "technologies": ["Python", "Pandas", "scikit-learn"],
-      "icon": "fas fa-chart-line",
-      "image": "assets/images/projects/salary.svg",
-      "github": "https://github.com/Rohithyadav18/ds_salary_proj",
-      "demo": "https://github.com/Rohithyadav18/ds_salary_proj"
     }
   ]
 }

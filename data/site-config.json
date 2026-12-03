@@ -1,14 +1,14 @@
 {
   "_instructions": "Site-wide configuration and meta tags. Update these values for SEO and branding.",
   "meta": {
-    "title": "Rohith Mogili Golla | Marketing Analyst",
-    "description": "Rohith Mogili Golla - Marketing Analyst | Portfolio",
+    "title": "Rohith Mogili Golla | Supply Chain Analyst",
+    "description": "Rohith Mogili Golla, Supply Chain Analyst at PepsiCo: inventory and demand planning, supplier performance and supply chain KPI reporting with Excel, SQL, Power BI, Tableau and SAP MM. Based in Chicago, IL.",
     "author": "Rohith Mogili Golla",
-    "keywords": "Marketing Analyst, Portfolio, Rohith Mogili Golla"
+    "keywords": "Supply Chain Analyst, Demand Planning, Inventory Management, Supplier Performance, SAP MM, Power BI, SQL, Rohith Mogili Golla"
   },
   "branding": {
     "name": "Rohith Mogili Golla",
-    "tagline": "Marketing Analyst"
+    "tagline": "Supply Chain Analyst"
   },
   "settings": {
     "year": 2026,

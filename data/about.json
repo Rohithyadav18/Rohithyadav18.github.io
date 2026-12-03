@@ -2,8 +2,8 @@
   "_instructions": "About section content - tell your professional story and showcase key metrics.",
   "sectionTitle": "About Me",
   "content": [
-    "Experienced Marketing Analyst with 2+ years of experience leveraging data analytics to optimize marketing performance, customer acquisition, and revenue growth across retail and e-commerce environments. I analyze large-scale customer and marketing datasets using SQL, Google BigQuery, GA4, Power BI, and Looker Studio to deliver actionable insights, executive dashboards, and predictive analytics.",
-    "Proven success in marketing attribution, customer segmentation, funnel optimization, cohort analysis, retention analytics, revenue forecasting, and campaign performance measurement. I automate reporting, build scalable BI solutions, identify growth opportunities, and partner with cross-functional teams to improve marketing ROI, customer engagement, and business performance through data-driven decision-making."
+    "Supply Chain Analyst with 2+ years of experience supporting supply chain planning, inventory management, demand planning, procurement, logistics, supplier performance, and operational reporting using Excel, SQL, Power BI, Tableau, SAP MM, ERP systems, WMS, and TMS. Experienced in analyzing inventory, demand and supply requirements, purchasing activity, lead times, supplier performance, and supply chain KPIs to support operational decisions.",
+    "Skilled in dashboard development, data validation, variance analysis, root cause analysis, and process improvement, with strong analytical and problem-solving capabilities and experience collaborating across planning, procurement, warehouse, logistics, and business teams."
   ],
   "highlights": [
     {
@@ -19,7 +19,7 @@
     {
       "icon": "fas fa-graduation-cap",
       "title": "MS",
-      "description": "Computer Science"
+      "description": "Computer Science, Governors State University"
     }
   ]
 }

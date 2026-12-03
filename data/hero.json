@@ -2,10 +2,10 @@
   "_instructions": "Hero section content.",
   "greeting": "Hello, I'm",
   "name": "Rohith Mogili Golla",
-  "title": "Marketing Analyst",
-  "summary": "Marketing Analyst with 2+ years of experience specializing in SQL, Python (Pandas, NumPy), LookML.",
+  "title": "Supply Chain Analyst",
+  "summary": "Demand planning · Inventory & replenishment · Supplier performance · Supply chain KPIs",
   "avatarUrl": "assets/images/profile.png",
-  "tagline": "Marketing Analyst",
+  "tagline": "Supply Chain Analyst",
   "stats": [
     {
       "label": "Years Experience",
@@ -18,8 +18,8 @@
       "icon": "fas fa-building"
     },
     {
-      "label": "Analytics Tools",
-      "value": "10+",
+      "label": "Supply Chain KPIs Tracked",
+      "value": "8+",
       "icon": "fas fa-chart-line"
     }
   ],
@@ -42,7 +42,7 @@
   "socialLinks": [
     {
       "platform": "LinkedIn",
-      "url": "http://www.linkedin.com/in/rohith-yadav-cs",
+      "url": "https://www.linkedin.com/in/rohith-mogiligolla",
       "icon": "fab fa-linkedin"
     },
     {
@@ -54,5 +54,6 @@
   "scrollIndicator": {
     "text": "Scroll to discover more",
     "icon": "fas fa-chevron-down"
-  }
+  },
+  "description": "Supply Chain Analyst with 2+ years of experience supporting supply chain planning, inventory management, demand planning, procurement, logistics, supplier performance, and operational reporting using Excel, SQL, Power BI, Tableau, SAP MM, ERP systems, WMS, and TMS."
 }

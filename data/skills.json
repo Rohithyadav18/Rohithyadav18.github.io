@@ -4,73 +4,103 @@
   "sectionTitle": "Skills & Technologies",
   "categories": [
     {
-      "name": "Analytics & Programming",
-      "icon": "fas fa-code",
+      "name": "Supply Chain & Operations",
+      "icon": "fas fa-truck",
       "skills": [
-        "SQL",
-        "Python (Pandas, NumPy)",
-        "LookML",
-        "Statistical Analysis",
-        "A/B Testing & Experimentation",
-        "Query Optimization"
+        "Supply Chain Planning",
+        "Inventory Management",
+        "Demand Planning",
+        "Procurement",
+        "Purchasing",
+        "Logistics",
+        "Order Management",
+        "Supplier Management",
+        "Material Planning",
+        "Replenishment",
+        "Warehouse Operations"
       ]
     },
     {
-      "name": "BI & Data Visualization",
+      "name": "Supply Chain Analytics",
       "icon": "fas fa-chart-line",
       "skills": [
+        "Inventory Analysis",
+        "Demand & Supply Analysis",
+        "Procurement Analysis",
+        "Supplier Performance Analysis",
+        "Cost Analysis",
+        "Lead Time Analysis",
+        "Variance Analysis",
+        "Root Cause Analysis",
+        "KPI Analysis",
+        "Process Improvement"
+      ]
+    },
+    {
+      "name": "Data & Reporting",
+      "icon": "fas fa-table",
+      "skills": [
+        "Microsoft Excel",
+        "Advanced Excel",
+        "SQL",
         "Power BI",
         "Tableau",
-        "Looker Studio",
-        "Interactive Dashboards",
-        "KPI Scorecards",
-        "Executive Reporting",
-        "Data Storytelling",
-        "Report Automation"
+        "Power Query",
+        "Pivot Tables",
+        "VLOOKUP",
+        "XLOOKUP",
+        "Data Analysis",
+        "Data Validation",
+        "Data Visualization",
+        "Dashboard Development",
+        "KPI Reporting"
       ]
     },
     {
-      "name": "Marketing Analytics",
-      "icon": "fas fa-bullhorn",
+      "name": "Systems & Tools",
+      "icon": "fas fa-cogs",
       "skills": [
-        "Marketing Attribution",
-        "Multi-Touch Attribution",
-        "Funnel Analysis",
-        "Conversion Rate Optimization (CRO)",
-        "Campaign Performance Analysis",
-        "Marketing ROI",
-        "Channel Performance Analysis",
-        "Marketing Mix Modeling (MMM)"
+        "ERP Systems",
+        "SAP",
+        "SAP MM",
+        "Oracle",
+        "WMS",
+        "TMS",
+        "MRP",
+        "Python",
+        "Pandas"
       ]
     },
     {
-      "name": "Customer Analytics",
+      "name": "Supply Chain KPIs",
+      "icon": "fas fa-bullseye",
+      "skills": [
+        "Inventory Turnover",
+        "Forecast Accuracy",
+        "Fill Rate",
+        "Service Level",
+        "On-Time Delivery (OTD)",
+        "On-Time In-Full (OTIF)",
+        "Lead Time",
+        "Stockout Rate",
+        "Backorder Rate",
+        "Inventory Accuracy",
+        "Supplier Performance",
+        "Purchase Price Variance (PPV)"
+      ]
+    },
+    {
+      "name": "Business Skills",
       "icon": "fas fa-users",
       "skills": [
-        "RFM Segmentation",
-        "Cohort Analysis",
-        "Retention Analysis",
-        "Customer Lifetime Value (CLV)",
-        "Customer Journey Analytics",
-        "Predictive Analytics",
-        "Revenue Forecasting"
-      ]
-    },
-    {
-      "name": "Data Platforms & Tools",
-      "icon": "fas fa-database",
-      "skills": [
-        "Google BigQuery",
-        "Google Analytics 4 (GA4)",
-        "Google Tag Manager (GTM)",
-        "Adobe Analytics",
-        "Mixpanel",
-        "Amplitude",
-        "Snowflake",
-        "dbt",
-        "Excel / Power Query",
-        "Data Modeling",
-        "ETL Concepts"
+        "Analytical Thinking",
+        "Problem Solving",
+        "Cross-Functional Collaboration",
+        "Stakeholder Communication",
+        "Reporting",
+        "Documentation",
+        "Decision Support",
+        "Attention to Detail"
       ]
     }
   ]

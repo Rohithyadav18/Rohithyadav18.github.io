@@ -1,18 +1,18 @@
 {
   "profile": {
     "name": "Rohith Mogili Golla",
-    "title": "Marketing Analyst",
-    "bio": "Experienced Marketing Analyst with 2+ years of experience leveraging data analytics to optimize marketing performance, customer acquisition, and revenue growth across retail and e-commerce environments. Expertise in analyzing large-scale customer and marketing datasets using SQL, Google BigQuery, GA4, Power BI, and Looker Studio to deliver actionable insights, executive dashboards, and predictive analytics. Proven success in marketing attribution, customer segmentation, funnel optimization, cohort analysis, retention analytics, revenue forecasting, and campaign performance measurement. Experienced in automating reporting, building scalable BI solutions, identifying growth opportunities, and partnering with cross-functional teams to improve marketing ROI, customer engagement, and business performance through data driven decision-making."
+    "title": "Supply Chain Analyst",
+    "bio": "Supply Chain Analyst with 2+ years of experience supporting supply chain planning, inventory management, demand planning, procurement, logistics, supplier performance, and operational reporting using Excel, SQL, Power BI, Tableau, SAP MM, ERP systems, WMS, and TMS. Experienced in analyzing inventory, demand and supply requirements, purchasing activity, lead times, supplier performance, and supply chain KPIs to support operational decisions. Skilled in dashboard development, data validation, variance analysis, root cause analysis, and process improvement, with strong analytical and problem-solving capabilities and experience collaborating across planning, procurement, warehouse, logistics, and business teams."
   },
   "contact": {
     "email": "rohithmogiligolla88@gmail.com",
     "phone": "+1 (312) 874-9531",
     "githubUsername": "Rohithyadav18",
-    "linkedin": "http://www.linkedin.com/in/rohith-yadav-cs"
+    "linkedin": "https://www.linkedin.com/in/rohith-mogiligolla"
   },
   "siteConfig": {
-    "domain": "",
+    "domain": "rohithmogiligolla.com",
     "title": "Rohith Mogili Golla - Portfolio",
-    "description": "Experienced Marketing Analyst with 2+ years of experience leveraging data analytics to optimize marketing performance, customer acquisition, and revenue growth across retail and e-commerce environments. Expertise in analyzing large-scale customer and marketing datasets using SQL, Google BigQuery, GA4, Power BI, and Looker Studio to deliver actionable insights, executive dashboards, and predictive analytics. Proven success in marketing attribution, customer segmentation, funnel optimization, cohort analysis, retention analytics, revenue forecasting, and campaign performance measurement. Experienced in automating reporting, building scalable BI solutions, identifying growth opportunities, and partnering with cross-functional teams to improve marketing ROI, customer engagement, and business performance through data driven decision-making."
+    "description": "Rohith Mogili Golla, Supply Chain Analyst at PepsiCo: inventory and demand planning, supplier performance and supply chain KPI reporting with Excel, SQL, Power BI, Tableau and SAP MM. Based in Chicago, IL."
   }
 }
