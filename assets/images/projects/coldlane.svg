@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0C4A6E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#grid)"/>
+  <rect width="600" height="400" fill="url(#glow)"/>
+  <g fill="none" stroke="#E0F2FE" stroke-width="6"><path d="M180 110 V250"/><circle cx="180" cy="280" r="30"/></g><circle cx="180" cy="280" r="20" fill="#38BDF8"/><rect x="174" y="170" width="12" height="100" fill="#38BDF8"/><path d="M240 160 H500 M240 260 H500" stroke="#E0F2FE" stroke-width="3" stroke-dasharray="10 8"/><polyline points="240,220 290,210 330,215 360,150 390,140 420,210 460,215 500,205" fill="none" stroke="#38BDF8" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="0" y="392" width="600" height="8" fill="#38BDF8" fill-opacity="0.9"/>
+</svg>

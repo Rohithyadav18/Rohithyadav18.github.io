@@ -1,7 +1,7 @@
 {
-  "_instructions": "Projects sourced from GitHub (github.com/Rohithyadav18), curated for supply chain analytics.",
+  "_instructions": "Projects sourced from GitHub (github.com/Rohithyadav18). The first three use real public data; the planning and logistics case studies use seeded synthetic data with known answers.",
   "sectionTitle": "Featured Projects",
-  "subtitle": "Supply chain analytics on real, public data, measured against simple baselines",
+  "subtitle": "Supply chain analytics across demand planning, inventory, procurement, supplier performance, MRP, warehousing and logistics, each measured against a simple baseline",
   "projects": [
     {
       "title": "Demand Forecasting",
@@ -50,6 +50,165 @@
       "image": "assets/images/projects/supplier-performance.svg",
       "github": "https://github.com/Rohithyadav18/supplier-performance-analytics",
       "demo": "https://github.com/Rohithyadav18/supplier-performance-analytics"
+    },
+    {
+      "title": "Supplier OTIF Bridge",
+      "category": "Supplier Performance",
+      "description": "Scores supplier OTIF four ways from the same 9,000 PO lines and bridges the ERP headline (86.0%) to the first-confirmed-date number (70.9%) by cause: early arrivals, re-promised dates and partial shipments. DuckDB SQL reference with a validated Power BI model.",
+      "technologies": [
+        "SQL",
+        "DuckDB",
+        "Power BI",
+        "OTIF",
+        "Python"
+      ],
+      "icon": "fas fa-handshake",
+      "image": "assets/images/projects/promisedrift.svg",
+      "github": "https://github.com/Rohithyadav18/promisedrift",
+      "demo": "https://github.com/Rohithyadav18/promisedrift"
+    },
+    {
+      "title": "Freight Invoice Audit",
+      "category": "Logistics & Transportation",
+      "description": "Re-rates 4,024 LTL and truckload invoices against the contract and diesel week in force on the ship date. Finds all 174 planted overcharges ($29.9K, mostly duplicate invoices) with none of the 50 look-alikes flagged, and benchmarks lanes on distance.",
+      "technologies": [
+        "SQL",
+        "DuckDB",
+        "Freight audit",
+        "LTL / TL",
+        "Python"
+      ],
+      "icon": "fas fa-file-invoice-dollar",
+      "image": "assets/images/projects/rerate.svg",
+      "github": "https://github.com/Rohithyadav18/rerate",
+      "demo": "https://github.com/Rohithyadav18/rerate"
+    },
+    {
+      "title": "Landed Cost & Sourcing",
+      "category": "Procurement",
+      "description": "Live-formula Excel workbook that prices 40 SKUs from China, Vietnam and Mexico, including the pipeline and safety stock a long ocean lead time forces. 35 of 40 SKUs are cheaper outside China at a 25% tariff ($534K a year), with a break-even tariff per SKU.",
+      "technologies": [
+        "Excel",
+        "Python",
+        "openpyxl",
+        "Landed cost",
+        "Safety stock"
+      ],
+      "icon": "fas fa-ship",
+      "image": "assets/images/projects/landedcost.svg",
+      "github": "https://github.com/Rohithyadav18/landedcost",
+      "demo": "https://github.com/Rohithyadav18/landedcost"
+    },
+    {
+      "title": "MRP & Shortage Pegging",
+      "category": "Material Planning",
+      "description": "MRP engine in DuckDB SQL over a four-level bill of materials that nets shared components once and pegs every shortage to the customer orders it will make late. A what-if on one slipped purchase order shows which orders move and the revenue behind them.",
+      "technologies": [
+        "SQL",
+        "DuckDB",
+        "MRP",
+        "Bill of materials",
+        "Python"
+      ],
+      "icon": "fas fa-sitemap",
+      "image": "assets/images/projects/pegtrace.svg",
+      "github": "https://github.com/Rohithyadav18/pegtrace",
+      "demo": "https://github.com/Rohithyadav18/pegtrace"
+    },
+    {
+      "title": "Excess & Obsolete Inventory Backtest",
+      "category": "Inventory Management",
+      "description": "Replays four excess and obsolete reserve policies at every quarter-end for 400 SKUs and scores them against stock actually unsold 12 months later. The forecast-based rule reserved $69K against $1.07M realized, because forecasts for declining SKUs ran over 10x sales.",
+      "technologies": [
+        "SQL",
+        "DuckDB",
+        "Power BI",
+        "E&O reserves",
+        "Backtesting"
+      ],
+      "icon": "fas fa-boxes-stacked",
+      "image": "assets/images/projects/eobacktest.svg",
+      "github": "https://github.com/Rohithyadav18/eobacktest",
+      "demo": "https://github.com/Rohithyadav18/eobacktest"
+    },
+    {
+      "title": "Spare Parts Forecasting",
+      "category": "Demand Planning",
+      "description": "Classifies 600 spare parts as smooth, erratic, intermittent or lumpy, then judges Croston, SBA, TSB and moving-average forecasts by the fill rate and stock each one produces at a 95% target, exposing the zero forecast that looks good on MAE.",
+      "technologies": [
+        "Python",
+        "SciPy",
+        "Croston / TSB",
+        "Fill rate",
+        "Inventory policy"
+      ],
+      "icon": "fas fa-gears",
+      "image": "assets/images/projects/lumpydemand.svg",
+      "github": "https://github.com/Rohithyadav18/lumpydemand",
+      "demo": "https://github.com/Rohithyadav18/lumpydemand"
+    },
+    {
+      "title": "Forecast Value Added (S&OP)",
+      "category": "Demand Planning",
+      "description": "Measures whether each S&OP step improves the forecast against a naive baseline. Statistical and planner steps cut WMAPE from 24.0% to 10.3%, while sales overrides added 1.4 points of error, with bootstrap confidence intervals and a Tableau workbook.",
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "Tableau",
+        "WMAPE",
+        "S&OP"
+      ],
+      "icon": "fas fa-stairs",
+      "image": "assets/images/projects/fvastairstep.svg",
+      "github": "https://github.com/Rohithyadav18/fvastairstep",
+      "demo": "https://github.com/Rohithyadav18/fvastairstep"
+    },
+    {
+      "title": "Warehouse Re-Slotting",
+      "category": "Warehouse Operations",
+      "description": "Re-slots 1,500 SKUs as an exact assignment problem under the routing pickers really walk, then replays held-out orders. A full aisle re-slot cuts picker travel by 54.6%; a 150-move plan still gets 24.3%, with each move ranked by the travel it saves.",
+      "technologies": [
+        "Python",
+        "SciPy",
+        "Optimization",
+        "Slotting",
+        "WMS data"
+      ],
+      "icon": "fas fa-warehouse",
+      "image": "assets/images/projects/reslot.svg",
+      "github": "https://github.com/Rohithyadav18/reslot",
+      "demo": "https://github.com/Rohithyadav18/reslot"
+    },
+    {
+      "title": "Cold Chain Excursion Analysis",
+      "category": "Logistics & Transportation",
+      "description": "Analyses temperature-logger data for 1,200 refrigerated shipments: pins every excursion minute to the leg where it happened, computes mean kinetic temperature and treats logger gaps as unknown. Tarmac legs on two air lanes caused 59% of excursion minutes.",
+      "technologies": [
+        "SQL",
+        "DuckDB",
+        "Tableau",
+        "Cold chain",
+        "Python"
+      ],
+      "icon": "fas fa-temperature-low",
+      "image": "assets/images/projects/coldlane.svg",
+      "github": "https://github.com/Rohithyadav18/coldlane",
+      "demo": "https://github.com/Rohithyadav18/coldlane"
+    },
+    {
+      "title": "Cost-to-Serve Analysis",
+      "category": "Logistics Cost",
+      "description": "Activity-based cost-to-serve for 200 customers that allocates GBP 13.8M of logistics cost under three driver sets. 12 of the top 50 accounts lose money under activity-based drivers, and 19 change sign depending on which driver is used.",
+      "technologies": [
+        "Python",
+        "Activity-based costing",
+        "Profitability",
+        "Sensitivity"
+      ],
+      "icon": "fas fa-scale-balanced",
+      "image": "assets/images/projects/costtoserve.svg",
+      "github": "https://github.com/Rohithyadav18/costtoserve",
+      "demo": "https://github.com/Rohithyadav18/costtoserve"
     },
     {
       "title": "Multi-Source Data Pipeline",

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#164E63"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#grid)"/>
+  <rect width="600" height="400" fill="url(#glow)"/>
+  <g fill="none" stroke="#CFFAFE" stroke-width="6" stroke-linejoin="round"><path d="M120 170 H330 V280 H120 Z"/><path d="M330 205 H400 L440 245 V280 H330"/></g><g fill="#22D3EE"><circle cx="170" cy="292" r="20"/><circle cx="390" cy="292" r="20"/></g><g fill="#22D3EE"><rect x="160" y="200" width="120" height="12" rx="6"/><rect x="160" y="228" width="90" height="12" rx="6"/></g><text x="470" y="200" font-family="Arial" font-size="64" font-weight="700" fill="#22D3EE">$</text>
+  <rect x="0" y="392" width="600" height="8" fill="#22D3EE" fill-opacity="0.9"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0%" stop-color="#F87171" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F87171" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#grid)"/>
+  <rect width="600" height="400" fill="url(#glow)"/>
+  <g fill="#F87171"><rect x="170" y="250" width="80" height="60" rx="4"/><rect x="260" y="250" width="80" height="60" rx="4"/><rect x="350" y="250" width="80" height="60" rx="4"/><rect x="215" y="182" width="80" height="60" rx="4"/><rect x="305" y="182" width="80" height="60" rx="4" fill="#FEE2E2"/><rect x="260" y="114" width="80" height="60" rx="4" fill="#FEE2E2"/></g><path d="M120 90 L480 330" stroke="#FEE2E2" stroke-width="5" stroke-opacity="0.5"/>
+  <rect x="0" y="392" width="600" height="8" fill="#F87171" fill-opacity="0.9"/>
+</svg>
